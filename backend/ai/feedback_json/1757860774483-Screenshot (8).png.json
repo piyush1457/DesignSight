@@ -1,0 +1,26 @@
+{
+  "image": "1757860774483-Screenshot (8).png",
+  "caption": "a screenshot of a black screen with a black background and a black background",
+  "detections": [
+    {
+      "bbox": [
+        0,
+        0,
+        1906,
+        1080
+      ],
+      "label": "laptop",
+      "severity": "high",
+      "explanation": "Detected a laptop with confidence 0.72. Size: 1906x1080. May affect layout or usability.",
+      "recommendations": [
+        "Ensure proper alignment with surrounding elements",
+        "Maintain sufficient padding and spacing",
+        "Check responsiveness on smaller screens"
+      ],
+      "roles": [
+        "designer",
+        "developer"
+      ]
+    }
+  ]
+}

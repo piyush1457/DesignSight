@@ -1,0 +1,36 @@
+{
+  "image": "1757857694358-Screenshot (7).png",
+  "caption": "a purple screen with a purple background and a purple background",
+  "detections": [
+    {
+      "bbox": [
+        1498,
+        487,
+        88,
+        273
+      ],
+      "label": "UI Element",
+      "severity": "medium",
+      "recommendation": "Check alignment and spacing",
+      "roles": [
+        "designer",
+        "developer"
+      ]
+    },
+    {
+      "bbox": [
+        104,
+        101,
+        1790,
+        933
+      ],
+      "label": "UI Element",
+      "severity": "medium",
+      "recommendation": "Check alignment and spacing",
+      "roles": [
+        "designer",
+        "developer"
+      ]
+    }
+  ]
+}

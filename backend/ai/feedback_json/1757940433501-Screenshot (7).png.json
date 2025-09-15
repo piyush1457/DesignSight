@@ -1,0 +1,47 @@
+{
+  "image": "1757940433501-Screenshot (7).png",
+  "caption": "a purple screen with a purple background and a purple background",
+  "detections": [
+    {
+      "bbox": [
+        1498,
+        487,
+        88,
+        273
+      ],
+      "label": "person",
+      "severity": "high",
+      "explanation": "Detected a person with confidence 0.75. Size: 88x273. May affect layout or usability.",
+      "recommendations": [
+        "Ensure proper alignment with surrounding elements",
+        "Maintain sufficient padding and spacing",
+        "Check responsiveness on smaller screens"
+      ],
+      "roles": [
+        "designer",
+        "developer",
+        "QA (Accessibility)"
+      ]
+    },
+    {
+      "bbox": [
+        104,
+        101,
+        1790,
+        933
+      ],
+      "label": "tv",
+      "severity": "low",
+      "explanation": "Detected a tv with confidence 0.25. Size: 1790x933. May affect layout or usability.",
+      "recommendations": [
+        "Ensure proper alignment with surrounding elements",
+        "Maintain sufficient padding and spacing",
+        "Check responsiveness on smaller screens"
+      ],
+      "roles": [
+        "designer",
+        "developer"
+      ]
+    }
+  ]
+}

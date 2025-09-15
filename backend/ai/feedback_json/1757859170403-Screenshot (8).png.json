@@ -1,0 +1,21 @@
+{
+  "image": "1757859170403-Screenshot (8).png",
+  "caption": "a screenshot of a black screen with a black background and a black background",
+  "detections": [
+    {
+      "bbox": [
+        0,
+        0,
+        1906,
+        1080
+      ],
+      "label": "UI Element",
+      "severity": "medium",
+      "recommendation": "Check alignment and spacing",
+      "roles": [
+        "designer",
+        "developer"
+      ]
+    }
+  ]
+}
